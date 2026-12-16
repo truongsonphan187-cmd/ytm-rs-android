@@ -1,6 +1,6 @@
 # ytm-rs Android
 
-[![Tải APK Android 0.6.2](docs/download-apk.svg)](undefined)
+[![Tải APK Android 0.6.2](docs/download-apk.svg)](https://github.com/truongsonphan187-cmd/ytm-rs-android/releases/download/v0.6.2/ytm-rs-0.6.2.apk)
 
 Mở tệp **ytm-rs-0.6.2.apk** vừa tải và chọn **Cài đặt** hoặc **Cập nhật**. Đây là bản thử nghiệm ký bằng khóa debug. [Xem thông tin bản phát hành và SHA-256](https://github.com/truongsonphan187-cmd/ytm-rs-android/releases/tag/v0.6.2).
 

@@ -1,0 +1,7 @@
+<resources>
+    <string name="import_songs">Mở danh sách trong ytm-rs</string>
+    <string name="reading_songs">Đang đọc danh sách…</string>
+    <string name="outside_music">Liên kết ngoài YouTube Music đã bị chặn.</string>
+    <string name="page_error">Không tải được trang. Kiểm tra mạng rồi bấm Trang chủ.</string>
+    <string name="no_songs">Chưa thấy bài hát. Hãy mở danh sách hoặc hàng đợi rồi thử lại.</string>
+</resources>
